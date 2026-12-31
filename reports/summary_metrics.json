@@ -1,0 +1,52 @@
+{
+  "source": "data\\raw\\cookie_cats.csv",
+  "filters": {
+    "initial_rows": 90189,
+    "rows_after_outlier": 90189,
+    "final_rows": 90189,
+    "p999_cutoff": 1073.6240000000107,
+    "outliers_affected": 91,
+    "outlier_strategy": "none",
+    "segment": "all"
+  },
+  "verdict": "DO NOT SHIP gate_40 (Keep gate_30)",
+  "ship_recommended": false,
+  "confidence_label": "High confidence (statistically and practically significant loss)",
+  "srm": {
+    "control_count": 44700,
+    "treatment_count": 45489,
+    "chi2_stat": 6.9024049496058275,
+    "p_value": 0.008607987810836262,
+    "srm_detected": false
+  },
+  "retention_1": {
+    "control_rate": 0.4481879194630872,
+    "treatment_rate": 0.44228274967574577,
+    "abs_diff": -0.005905169787341458,
+    "rel_lift": -0.01317565585974659,
+    "p_value": 0.07440965529691913,
+    "adjusted_p_value": 0.07440965529691913,
+    "bootstrap_ci": [
+      -0.012522074958456631,
+      0.0006061694094936228
+    ]
+  },
+  "retention_7": {
+    "control_rate": 0.19020134228187918,
+    "treatment_rate": 0.18200004396667327,
+    "abs_diff": -0.008201298315205913,
+    "rel_lift": -0.043119034896460164,
+    "p_value": 0.001554249975614329,
+    "adjusted_p_value": 0.003108499951228658,
+    "bootstrap_ci": [
+      -0.01335625406009358,
+      -0.0031113273051778362
+    ],
+    "bayesian_prob_treat_beats_control": 0.00097,
+    "bayesian_expected_loss_ship_treat": 0.008216699214876284
+  },
+  "power_d7": {
+    "mde_abs": 0.007376150061811748,
+    "mde_rel": 0.038780746619970025
+  }
+}

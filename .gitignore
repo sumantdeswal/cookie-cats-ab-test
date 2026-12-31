@@ -1,0 +1,22 @@
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local raw archive (CSV in data/raw/cookie_cats.csv can be tracked for Streamlit Cloud)
+archive.zip
+.env
