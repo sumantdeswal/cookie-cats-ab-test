@@ -45,10 +45,3 @@ In **Cookie Cats**, players encounter progression gates that require waiting or 
    ```bash
    pytest -v
    ```
-
-## Deploy to Streamlit Community Cloud
-
-1. Push this repository to GitHub (make sure `data/raw/cookie_cats.csv` is included if you want the live app to pre-load the dataset automatically).
-2. Go to [share.streamlit.io](https://share.streamlit.io/) and click **New app**.
-3. Select your GitHub repository, branch (`main`), and set **Main file path** to `app.py`.
-4. Click **Deploy**: Streamlit Community Cloud automatically installs `requirements.txt` and respects `.streamlit/config.toml`.
